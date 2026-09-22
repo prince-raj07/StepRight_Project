@@ -7,7 +7,7 @@ ORDERS_ROW_SCHEMA = StructType([
     StructField('order_id',StringType()),
     StructField('customer_id',StringType()),
     StructField('order_status',StringType()),
-    StructField('order_data',StringType()),
+    StructField('order_date',StringType()),
     StructField('updated_at',StringType()),
     StructField('shipping_address_id',StringType()),
     StructField('shipping_city',StringType()),
